@@ -10,7 +10,10 @@ This pattern looks harmless. It checks that a text is made of words with single 
 
 Give it `aaaaaaaa!` and it has to say no, because of the `!`. A person sees that at once. A backtracking regex engine, the kind JavaScript uses, reads those nine characters 766 times first.
 
-![The trace: the engine climbs to the end once, then keeps falling back to try another way](../images/trace-light.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../images/trace-dark.svg">
+  <img src="../images/trace-light.svg" alt="The trace: the engine climbs to the end once, then keeps falling back to try another way" width="100%">
+</picture>
 
 Height is the position in the text and time runs to the right. Red means the engine went back.
 
