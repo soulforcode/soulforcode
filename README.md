@@ -46,9 +46,9 @@ Things that took a while to figure out, written down with the measurements and s
 | [**The network adapter that sometimes won't start**](notes/wintun-code-31.md) | Wintun and Windows error code 31, and what we changed without knowing the exact cause. |
 | [**Chrome hides DLLs from your folder**](notes/browsers-hide-dlls.md) | The folder picker skips files without telling anyone. What still works. |
 
-<a href="notes/nine-characters-766-reads.md"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/trace-dark.svg">
   <img src="images/trace-light.svg" alt="A jagged line showing a regex engine going back and forth over nine characters, 766 times." width="100%">
-</picture></a>
+</picture>
 
 <sub>A regex engine reading nine characters 766 times.</sub>
