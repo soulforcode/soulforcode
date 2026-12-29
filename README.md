@@ -9,7 +9,7 @@ Hi, I'm Soul, a computer programming student. When something annoys me while I p
 
 ## Projects
 
-<a href="https://github.com/soulforcode/nearlan"><img src="images/nearlan.png" alt="Nearlan. Host Minecraft for your friends. No port forwarding, no account, free." width="100%"></a>
+<a href="https://github.com/soulforcode/nearlan"><img src="images/card-nearlan.png" alt="Nearlan. Host Minecraft for your friends. No port forwarding, no account, free." width="100%"></a>
 
 ### [Nearlan](https://github.com/soulforcode/nearlan)
 
@@ -20,14 +20,14 @@ Open a room, send your friends the code and play together from your own PCs. Nea
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/soulforcode/farkal"><img src="images/farkal.png" alt="The FarkAl start page. It says: Download only what changed, not the whole folder."></a>
+<a href="https://github.com/soulforcode/farkal"><img src="images/card-farkal.png" alt="The FarkAl start page. It says: Download only what changed, not the whole folder."></a>
 <h3><a href="https://github.com/soulforcode/farkal">FarkAl</a></h3>
 Compares a folder on two computers and sends only the files that differ, straight from browser to browser.
 <br><br>
 <a href="https://soulforcode.github.io/farkal/">Try it</a> · <code>TypeScript</code> <code>WebRTC</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/soulforcode/regex-seismograph"><img src="images/regex-seismograph.png" alt="Regex Seismograph showing a pattern with exponential backtracking and the trace of what the engine reads."></a>
+<a href="https://github.com/soulforcode/regex-seismograph"><img src="images/card-regex-seismograph.png" alt="Regex Seismograph showing a pattern with exponential backtracking and the trace of what the engine reads."></a>
 <h3><a href="https://github.com/soulforcode/regex-seismograph">Regex Seismograph</a></h3>
 Finds regular expressions that can freeze a program, proves it with a real input, and draws what happens.
 <br><br>
